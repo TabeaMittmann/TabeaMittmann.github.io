@@ -2,7 +2,7 @@
 % Tabea C. Mittmann — Academic CV
 % Adapted from Jake Gutierrez's CV template (MIT)
 %   https://github.com/jakegut/resume
-% Build: `make` (uses pdflatex; see Makefile)
+% Build: `make cv` -> ../docs/Tabea-Mittmann-CV.pdf
 %-------------------------
 \documentclass[letterpaper,11pt]{article}
 
@@ -75,6 +75,14 @@
     \end{tabular*}\vspace{-7pt}
 }
 
+\newcommand{\cvTeaching}[3]{%
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \small\textbf{#1} & \small #2 \\
+    \end{tabular*} \\
+    \vspace{-2pt}\small{#3}\vspace{2pt}
+}
+
 % publication entry: {authors}{title}{venue}{year}{doi}
 \newcommand{\pub}[5]{%
   \item\small{
@@ -97,13 +105,13 @@
 % Header
 %-------------------------
 \begin{center}
-    {\Huge \scshape Tabea C. Mittmann} \\ \vspace{2pt}
+    {\Huge \scshape Tabea C. Mittmann} \\ \vspace{3pt}
     \small
-    Münster, Germany \;|\;
-    \href{mailto:t.mittmann@uni-muenster.de}{t.mittmann@uni-muenster.de} \;|\;
-    \href{https://www.linkedin.com/in/tabea-mittmann}{LinkedIn} \;|\;
+    Münster, Germany \;\textemdash\;
+    \href{mailto:t.mittmann@uni-muenster.de}{t.mittmann@uni-muenster.de} \;\textemdash\;
+    \href{https://tabea.me}{tabea.me} \;\textemdash\;
+    \href{https://www.linkedin.com/in/tabea-mittmann}{LinkedIn} \;\textemdash\;
     \href{https://orcid.org/0009-0009-7567-6252}{ORCID 0009-0009-7567-6252} \\
-    Date of birth: 13 October 2001 \\
     \vspace{2pt}
     \textit{\footnotesize Updated \today}
 \end{center}
@@ -116,12 +124,35 @@
 
   \cvHeading
     {University of Münster}{Apr 2019 -- May 2027}
-    {Doctor of Medicine (MD), State Exam in Medicine}{Münster, Germany}
+    {Medicine, State Examination in Medicine and Doctor of Medicine (Dr. med.)}{Münster, Germany}
     \bullets
-      \resumeItem{First State Exam (M1, 2021): grade \textbf{1}. Within the top 1\% of students.}
-      \resumeItem{Second State Exam (M2, 2025): grade \textbf{1}. Within the top 1\% of students.}
-      \resumeItem{USMLE Step~1: \textbf{Pass} (2024). USMLE Step~2 CK: score \textbf{273} (2026).}
-      \resumeItem{Currently completing the final clinical year and additional research training in \textit{Experimental Medicine}.}
+      \resumeItem{First State Examination (2021): grade \textbf{1}; Second State Examination (2025): grade \textbf{1}, both in the top 1\%.}
+      \resumeItem{USMLE Step~1 (2024): \textbf{Pass}; USMLE Step~2 CK (2026): score \textbf{273}, in the top 5\%.}
+      \resumeItem{Currently completing the final clinical year electives in OB/GYN, Surgery, and Internal Medicine.}
+      \resumeItem{Experimental Medicine program: additional training in Microscopy and Molecular Biology.}
+    \bulletsEnd
+
+\sectionListEnd
+
+%-------------------------
+% Clinical Experience
+%-------------------------
+\section{Clinical Experience}
+\sectionList
+
+  \cvHeading
+    {University of Pittsburgh Medical Center}{Aug 2026 -- Oct 2026}
+    {Clinical electives in Internal Medicine}{Pittsburgh, PA, USA}
+    \bullets
+      \resumeItem{Clinical elective in Hematology/Oncology (inpatient service) at UPMC Shadyside.}
+      \resumeItem{Clinical elective in Infectious Diseases (consulting service) at UPMC Presbyterian.}
+    \bulletsEnd
+
+  \cvHeading
+    {St. Franziskus-Hospital Münster}{May 2026 -- Aug 2026}
+    {Clinical rotations in Surgery}{Münster, Germany}
+    \bullets
+      \resumeItem{Clinical rotations in General Surgery, Trauma Surgery, Vascular Surgery, and Pediatric Surgery.}
     \bulletsEnd
 
 \sectionListEnd
@@ -134,12 +165,14 @@
 
   \cvHeading
     {University of California, San Francisco}{Apr 2022 -- Sep 2023}
-    {Visiting Student Researcher in Dr. Hani Goodarzi's Lab}{San Francisco, CA, USA}
+    {Visiting Student Researcher, Goodarzi Lab}{San Francisco, CA, USA}
     \bullets
-      \resumeItem{Studied the RNA-binding protein (RBP) RBMS3 and its mechanism in breast cancer progression and metastasis.}
-      \resumeItem{Designed and executed multiple CRISPRi-based functional screens to investigate RBP and miRNA function in cancer.}
-      \resumeItem{Applied molecular biology techniques: cell culture, CRISPRi-mediated knockdown, molecular cloning, PCR and RT-qPCR, SLAM-seq, single-cell RNA-seq, and library preparation.}
-      \resumeItem{Funded by the Boehringer Ingelheim Fonds MD fellowship with 35,000 €.}
+      \resumeItem{Investigated post-transcriptional regulation of breast cancer metastasis, contributing to the identification and functional characterization of the RBMS3--TXNIP metastasis-suppressive regulatory axis.}
+      \resumeItem{Generated shRNA-mediated RBMS3 knockdown breast cancer cell lines and performed SLAM-seq experiments to determine how RBMS3 depletion alters mRNA stability.}
+      \resumeItem{Designed and executed dual-reporter assays testing the regulatory activity of RBMS3 on candidate target mRNAs and demonstrating the dependence on RBMS3-binding sequences.}
+      \resumeItem{Constructed a dual-guide CRISPRi library targeting candidate downstream effectors of RBMS3 for functional validation and contributed to sequencing-data analysis and interpretation.}
+      \resumeItem{Performed massively parallel reporter assays (MPRA) profiling of 5' and 3' untranslated-region activity across multiple cell types for the PARADE study, investigating cell-type-specific mRNA expression and rational mRNA sequence design.}
+      \resumeItem{Carried out single-cell RNA-seq experiments following RNA-binding protein knockdown for the MPAQT project on accurate isoform quantification from RNA sequencing data.}
     \bulletsEnd
 
 \sectionListEnd
@@ -154,10 +187,11 @@
 %-------------------------
 % Fellowships & Honors
 %-------------------------
+\newpage
 \section{Fellowships \& Honors}
 \sectionList
-  \resumeItem{\textbf{Studienstiftung des Deutschen Volkes} --- Fellowship of the German National Academic Foundation \hfill 2023 -- 2026}
-  \resumeItem{\textbf{Boehringer Ingelheim Fonds MD Fellowship} --- Research fellowship at the Goodarzi Lab, UCSF \hfill 2022 -- 2023}
+  \resumeItem{\textbf{Studienstiftung des Deutschen Volkes:} Fellowship of the German Academic Scholarship Foundation \hfill 2023 -- 2027}
+  \resumeItem{\textbf{Boehringer Ingelheim Fonds MD Fellowship:} research fellowship supporting work at UCSF \hfill 2022 -- 2023}
 \sectionListEnd
 
 %-------------------------
@@ -166,29 +200,39 @@
 \section{Teaching}
 \textit{\small All positions at the University of Münster.}
 \sectionList
-  \cvSubheading{\textbf{Biochemistry Laboratory Course Tutor}}{2021}
-  \cvSubheading{\textbf{Anatomy and Imaging Course Tutor}}{2020, 2022}
-  \cvSubheading{\textbf{MeDocs --- IT Support for Lecturers} (online teaching during COVID-19)}{2020 -- 2021}
+  \cvTeaching{Biochemistry Laboratory Course Tutor}{2021}{Instructed and guided students in biochemistry wet-lab protocols.}
+  \cvTeaching{Anatomy and Imaging Course Tutor}{2020, 2022}{Assisted students in learning human anatomy and anatomical imaging.}
+  \cvTeaching{MeDocs --- IT Support for Lecturers}{2020 -- 2021}{Provided technical support for online lectures during the COVID-19 pandemic.}
 \sectionListEnd
 
 %-------------------------
-% Skills
+% Methods & Skills
 %-------------------------
 \section{Methods \& Skills}
 \small
 \begin{multicols}{2}
-\noindent\textbf{Wet lab:} mammalian cell culture, molecular cloning, PCR, CRISPRi functional screens, lentiviral vector handling, single-cell RNA-seq, RNA-seq library preparation.
+\noindent\textbf{Experimental:} mammalian cell culture, molecular cloning, lentiviral transduction, shRNA-mediated and CRISPRi-mediated knockdown, PCR, RT-qPCR.
 
 \vspace{4pt}
-\noindent\textbf{Topics:} cancer biology, molecular biology, translational research, RNA-binding proteins, breast cancer metastasis, mRNA stability.
+\noindent\textbf{Sequencing \& functional genomics:} SLAM-seq, single-cell RNA-seq, RNA-seq library preparation, massively parallel reporter assays (MPRA), CRISPRi screening.
 
 \columnbreak
 
-\noindent\textbf{Clinical training:} full preclinical and clinical curriculum, University of Münster MD program; final-year clinical rotations (Praktisches Jahr); USMLE Step~1 and Step~2 CK passed.
+\noindent\textbf{Data analysis:} RNA-seq and sequencing-data analysis, differential expression analysis, data visualization.
 
 \vspace{4pt}
-\noindent\textbf{Languages:} German (native), English (fluent --- TOEFL 115), French (fluent --- DELF B2).
+\noindent\textbf{Research interests:} cancer gene regulation, epigenetics, functional genomics, RNA-binding proteins, cancer metastasis, gynecologic oncology, translational cancer research.
 \end{multicols}
 \normalsize
+
+%-------------------------
+% Languages
+%-------------------------
+\section{Languages}
+\sectionList
+  \resumeItem{\textbf{German:} native proficiency}
+  \resumeItem{\textbf{English:} full working proficiency, TOEFL score 115}
+  \resumeItem{\textbf{French:} limited working proficiency, DELF level B2}
+\sectionListEnd
 
 \end{document}

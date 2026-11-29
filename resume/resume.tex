@@ -1,6 +1,6 @@
 %-------------------------
 % Tabea C. Mittmann — 1-page Resume
-% Companion to cv.tex; same content, condensed for general use.
+% Companion to cv.tex; same content, condensed to one page.
 % Build: `make resume` -> ../docs/Tabea-Mittmann-Resume.pdf
 %-------------------------
 \documentclass[letterpaper,10pt]{article}
@@ -38,13 +38,13 @@
 % Custom commands
 %-------------------------
 \newcommand{\me}{\textbf{T.~C.~Mittmann}}
-\newcommand{\etal}{\textit{et~al}}
+\newcommand{\etal}{\textit{et~al.}}
 
 \newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-3pt}}}
 
 \newcommand{\rHeading}[4]{%
   \vspace{-2pt}\item
-    \begin{tabular*}{0.99\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & #2 \\
       \textit{\small#3} & \textit{\small #4} \\
     \end{tabular*}\vspace{-7pt}
@@ -66,15 +66,16 @@
 \begin{center}
     {\LARGE \scshape Tabea C. Mittmann} \\ \vspace{2pt}
     \small
-    Münster, Germany \;|\;
-    \href{mailto:t.mittmann@uni-muenster.de}{t.mittmann@uni-muenster.de} \;|\;
-    \href{https://www.linkedin.com/in/tabea-mittmann}{LinkedIn} \;|\;
+    Münster, Germany \;\textemdash\;
+    \href{mailto:t.mittmann@uni-muenster.de}{t.mittmann@uni-muenster.de} \;\textemdash\;
+    \href{https://tabea.me}{tabea.me} \;\textemdash\;
+    \href{https://www.linkedin.com/in/tabea-mittmann}{LinkedIn} \;\textemdash\;
     \href{https://orcid.org/0009-0009-7567-6252}{ORCID}
 \end{center}
 
 \vspace{-6pt}
 \noindent\small
-MD candidate at the University of Münster with a strong interest in translational research at the intersection of cancer biology, molecular medicine, and clinical care. Wet-lab experience in CRISPRi functional screens and RNA biology from a research stay at UCSF.
+MD candidate (Dr.\ med., May 2027) at the University of Münster training at the intersection of cancer gene regulation, functional genomics, and clinical oncology. Co-first author in \textit{Science Advances} (2026) from a 17-month UCSF research stay (Boehringer Ingelheim Fonds MD Fellow).
 \normalsize
 
 %-------------------------
@@ -84,8 +85,8 @@ MD candidate at the University of Münster with a strong interest in translation
 \sectionList
 
   \rHeading
-    {Westfälische Wilhelms-Universität Münster --- Doctor of Medicine (MD)}{Apr 2019 -- May 2027}
-    {State Exam M1 (2021) and M2 (2025): grade \textbf{1}, top 1\%. USMLE Step~1: Pass (2024); Step~2 CK: \textbf{273}.}{Münster, Germany}
+    {University of Münster --- Medicine (State Exam \& Dr. med.)}{Apr 2019 -- May 2027}
+    {M1 \& M2: grade \textbf{1} (top 1\%); USMLE Step~1: Pass, Step~2 CK: \textbf{273} (top 5\%); Experimental Medicine}{Münster, Germany}
 
 \sectionListEnd
 
@@ -97,23 +98,40 @@ MD candidate at the University of Münster with a strong interest in translation
 
   \rHeading
     {University of California, San Francisco --- Visiting Student Researcher}{Apr 2022 -- Sep 2023}
-    {Goodarzi Lab --- RNA-binding proteins in breast cancer metastasis (Boehringer Ingelheim Fonds MD fellowship)}{San Francisco, CA, USA}
+    {Goodarzi Lab --- Boehringer Ingelheim Fonds MD Fellowship}{San Francisco, CA, USA}
     \bullets
-      \resumeItem{Designed and executed multiple CRISPRi functional screens to investigate the role of RNA-binding proteins (RBPs) in breast cancer progression and metastasis.}
-      \resumeItem{Applied molecular biology techniques: cell culture, molecular cloning, PCR, single-cell RNA-seq, and RNA-seq library preparation.}
-      \resumeItem{Contributed to translational cancer research at the intersection of RNA biology and disease mechanisms; \textbf{co-first author} on the resulting paper in \textit{Science Advances} (2026).}
+      \resumeItem{Characterized the \textbf{RBMS3--TXNIP} metastasis-suppressive axis in breast cancer via shRNA knockdown, \textbf{SLAM-seq} mRNA stability profiling, and dual-reporter validation (\textbf{co-first author}, \textit{Science Advances} 2026).}
+      \resumeItem{Constructed a \textbf{dual-guide CRISPRi library} targeting downstream RBMS3 effectors for functional validation and contributed to sequencing-data analysis and interpretation.}
+      \resumeItem{Executed \textbf{MPRA} profiling of 5'/3' UTR activity across cell types (\textbf{PARADE}) and \textbf{scRNA-seq} following RBP knockdown for multi-platform isoform quantification (\textbf{MPAQT}).}
     \bulletsEnd
 
 \sectionListEnd
 
 %-------------------------
-% Selected Publications
+% Clinical Experience
+%-------------------------
+\section{Clinical Experience}
+\sectionList
+
+  \rHeading
+    {University of Pittsburgh Medical Center --- Clinical Electives in Internal Medicine}{Aug 2026 -- Oct 2026}
+    {Hematology/Oncology inpatient (UPMC Shadyside); Infectious Diseases consults (UPMC Presbyterian)}{Pittsburgh, PA, USA}
+
+  \rHeading
+    {St. Franziskus-Hospital Münster --- Clinical Rotations in Surgery}{May 2026 -- Aug 2026}
+    {General Surgery, Trauma Surgery, Vascular Surgery, and Pediatric Surgery}{Münster, Germany}
+
+\sectionListEnd
+
+%-------------------------
+% Publications
 %-------------------------
 \section{Publications}
 \small
 \noindent
-Karner~H.\textsuperscript{$\dagger$}, \me\textsuperscript{$\dagger$}, \etal\ \textbf{Integrative analysis of mRNA stability regulation uncovers a metastasis-suppressive program in breast cancer.} \textit{Science Advances} \textbf{12}, eaea9061 (2026). \href{https://doi.org/10.1126/sciadv.aea9061}{doi:10.1126/sciadv.aea9061} \;|\; \textsuperscript{$\dagger$}co-first authors. \\[2pt]
-Khoroshkin~M., \ldots, \me, \etal\ \textbf{A generative framework for enhanced cell-type specificity in rationally designed mRNAs.} \textit{bioRxiv} (2024). \href{https://doi.org/10.1101/2024.12.31.630783}{doi:10.1101/2024.12.31.630783}
+Karner~H.\textsuperscript{$\dagger$}, \me\textsuperscript{$\dagger$}, \etal\ \textbf{Integrative analysis of mRNA stability regulation uncovers a metastasis-suppressive program in breast cancer.} \textit{Science Advances} (2026). \href{https://doi.org/10.1126/sciadv.aea9061}{doi:10.1126/sciadv.aea9061} (\textsuperscript{$\dagger$}co-first). \\[2pt]
+Apostolides~M., \ldots, \textbf{Mittmann~T.}, \etal\ \textbf{Accurate isoform quantification in bulk and single-cell RNA-seq by integrating multi-platform sequencing data and sequence-to-expression models.} \textit{bioRxiv} (2026). \href{https://doi.org/10.1101/2024.07.11.603067}{doi:10.1101/2024.07.11.603067} \\[2pt]
+Khoroshkin~M., \ldots, \textbf{Mittmann~T.}, \etal\ \textbf{A generative framework for enhanced cell-type specificity in rationally designed mRNAs.} \textit{bioRxiv} (2024). \href{https://doi.org/10.1101/2024.12.31.630783}{doi:10.1101/2024.12.31.630783}
 \normalsize
 
 %-------------------------
@@ -122,9 +140,10 @@ Khoroshkin~M., \ldots, \me, \etal\ \textbf{A generative framework for enhanced c
 \section{Fellowships \& Honors}
 \small
 \noindent
-\textbf{Studienstiftung des Deutschen Volkes} (German National Academic Foundation), three-year fellowship --- 2023--2026 \;|\;
-\textbf{Boehringer Ingelheim Fonds MD Fellowship} (17 months) --- 2022--2023 \;|\;
-\textbf{First} (2021) \& \textbf{Second} (2025) \textbf{State Exam in Medicine} --- grade 1, top 1\%.
+\textbf{Studienstiftung des Deutschen Volkes} (German Academic Scholarship Foundation), 2023--2027 \;\textemdash\;
+\textbf{Boehringer Ingelheim Fonds MD Fellowship} (UCSF), 2022--2023 \;\textemdash\;
+\textbf{German State Exams M1 \& M2}: grade 1 (top 1\%) \;\textemdash\;
+\textbf{USMLE Step 2 CK}: 273 (top 5\%).
 \normalsize
 
 %-------------------------
@@ -133,21 +152,19 @@ Khoroshkin~M., \ldots, \me, \etal\ \textbf{A generative framework for enhanced c
 \section{Teaching}
 \small
 \noindent
-\textbf{Biochemistry Laboratory Course Tutor} (2021) \;|\;
-\textbf{Anatomy \& Imaging Course Tutor} (2020, 2022) \;|\;
-\textbf{MeDocs --- IT Support for Lecturers} (2020--2021), University of Münster.
+\textbf{Biochemistry Lab Course Tutor} (2021) \;\textemdash\; \textbf{Anatomy \& Imaging Tutor} (2020, 2022) \;\textemdash\; \textbf{MeDocs Lecturer IT Support} (2020--2021), University of Münster.
 \normalsize
 
 %-------------------------
-% Skills
+% Methods & Skills
 %-------------------------
-\section{Skills}
+\section{Methods, Research Interests \& Languages}
 \small
 \noindent
-\textbf{Wet lab:} mammalian cell culture, molecular cloning, PCR, CRISPRi functional screens, lentiviral vector handling, single-cell RNA-seq, RNA-seq library preparation. \\[2pt]
-\textbf{Topics:} cancer biology, molecular biology, translational research, RNA biology, breast cancer metastasis, mRNA stability. \\[2pt]
-\textbf{Clinical:} University of Münster MD curriculum (preclinical + clinical); final-year clinical rotations (Praktisches Jahr); USMLE Step~1 and Step~2 CK passed. \\[2pt]
-\textbf{Languages:} German (native), English (fluent --- TOEFL 115), French (fluent --- DELF B2).
+\textbf{Experimental:} mammalian cell culture, molecular cloning, lentiviral transduction, shRNA \& CRISPRi knockdown, PCR, RT-qPCR. \\[2pt]
+\textbf{Genomics \& Analysis:} SLAM-seq, scRNA-seq, RNA-seq library prep, MPRA, CRISPRi screening; RNA-seq \& differential expression analysis, data visualization. \\[2pt]
+\textbf{Research interests:} cancer gene regulation, epigenetics, functional genomics, RNA-binding proteins, metastasis, gynecologic \& translational oncology. \\[2pt]
+\textbf{Languages:} German (native), English (full working proficiency, TOEFL 115), French (limited working proficiency, DELF B2).
 \normalsize
 
 \end{document}

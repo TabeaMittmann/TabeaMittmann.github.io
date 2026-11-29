@@ -4,31 +4,32 @@ Personal site for Tabea C. Mittmann (MD candidate, University of Münster). Stat
 
 ## File map
 
-- `index.html` — homepage (single-page scroll: hero, currently, about, publications, experience, honors, languages, contact)
-- `cv/index.html` — formal CV page (single-page scroll: summary, education, research, publications, honors, teaching, skills, languages)
+- `index.html` — homepage (Editorial Monograph + Research Dossier: about/postdoc focus, featured research & publications with pathway schematic, methods toolkit, experience & education, honors & languages, contact)
+- `cv/index.html` — formal CV page (single-page scroll: summary, education, clinical, research, publications, honors, teaching, methods, languages)
 - `styles.css` — all site styles, shared across both pages
-- `data/` — source material from the user (CV PDF, LinkedIn export). Not deployed.
+- `img/photo.jpg` — portrait photo used on the website and Open Graph preview
+- `data/` — private source material from the user (CV PDFs, LinkedIn exports). Gitignored, not deployed.
 - `resume/` — separate LaTeX project building three PDFs:
   - `cv.tex` + `publications.tex` → `docs/Tabea-Mittmann-CV.pdf` (2 pages)
   - `cv-photo.tex` + `publications.tex` + `photo.jpg` → `docs/Tabea-Mittmann-CV-Photo.pdf` (Lebenslauf-style variant with headshot in the header)
   - `resume.tex` → `docs/Tabea-Mittmann-Resume.pdf` (1 page)
-- `docs/` — built PDFs (committed; linked from `cv/index.html`).
+- `docs/` — built PDFs (committed; linked from `index.html` and `cv/index.html`).
 
 ## Design system
 
-Editorial / book-frontmatter aesthetic. Two-column layout: sticky sidebar with the user's name + nav + contact, and a serif content column on the right. Distinctly different from the sibling site `ashirborah.github.io`, which uses a vertical-scroll-with-hero pattern.
+Editorial Monograph + Research Dossier aesthetic. Two-column layout: sticky sidebar with portrait + name + postdoc status pill + nav + contact, and a serif/sans content column on the right.
 
-- **Palette** (`:root` of `styles.css`):
-  - `--bg: #f6f3eb` (warm cream paper)
-  - `--ink: #1a1612` (warm near-black, headings)
-  - `--text: #2a2622` (body)
-  - `--muted: #7a7268`
-  - `--rule: #d8d2c2`
-  - `--accent: #6e3848` (muted plum — used sparingly for italic accents, links, Roman numerals)
+- **Palette** (`:root` of `styles.css`, WCAG AA/AAA verified):
+  - `--bg: #f6f3eb` / `--surface: #fbf9f4` (warm cream paper)
+  - `--ink: #1a1612` / `--text: #2a2622`
+  - `--muted: #5e564d` (6.50:1 on `--bg`; dark mode `#9e9587`, 6.26:1)
+  - `--rule: #dad3c3`
+  - `--accent: #8b2d52` (rose-berry pink, 7.30:1 AAA; dark mode `#d98fa7`, 7.44:1 AAA)
+  - `--accent-underline: #8b2d5273` (visible resting link underline)
   - Auto dark mode via `prefers-color-scheme`.
-- **Type**: All Newsreader (Google Fonts variable serif) for headings and body — italics carry a lot of weight in this design. JetBrains Mono for tabular details (years, periods, DOIs, pub numbers).
-- **Layout**: `.page` is a 260px sidebar + flexible content column, max 1040px wide, 80px outer padding. Below 900px the sidebar collapses above the content (no longer sticky).
-- **Section heading pattern**: `<p class="eyebrow"><span class="roman">i.</span> Section name</p>` — small-caps tracked label with a lowercase Roman numeral in italic plum. The `<h2>` is hidden (the eyebrow replaces it visually) but kept in markup for semantic structure when needed.
+- **Type**: Newsreader (variable serif) for headings, lede, and prose; Inter (sans) for UI chrome, pill tags, author lists, and buttons; JetBrains Mono for dates and exact-case DOIs.
+- **Layout**: `.page` is a 268px sidebar + flexible content column, max 1080px wide. Below 920px the sidebar collapses into a compact horizontal identity + wrap nav so About and Research stay above the fold on mobile.
+- **Section heading pattern**: `<h2 class="eyebrow"><span class="roman">i.</span> Section name</h2>` — real semantic `<h2>` headings with rose italic Roman numerals.
 - **No hero, no typing animation, no scroll-prompt arrow, no fade-in** — those are sibling-site patterns; this site is intentionally quieter.
 - **Active nav state**: scrolling syncs an `.active` class onto the matching sidebar link.
 
